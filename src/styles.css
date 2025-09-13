@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-900 text-slate-100 antialiased; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { max-width: 1000px; margin: 40px auto; padding: 0 16px; }
+.card { @apply bg-slate-800/50 p-6 rounded-2xl shadow-lg border border-slate-700/40; }
+.input { @apply w-full px-3 py-2 rounded-md bg-slate-700/30 border border-slate-600 text-slate-100; }
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold; }
+.muted { @apply text-slate-400; }
+.template-badge { @apply px-3 py-1 rounded-full bg-slate-700/50 text-sm; }
+.profile-img { @apply w-28 h-28 rounded-full object-cover border-2 border-white/20; }
